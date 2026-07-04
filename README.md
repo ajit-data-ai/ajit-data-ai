@@ -1,6 +1,6 @@
 # Hi, I'm Ajit 👋
 
-Data engineer from Mumbai. This account is where my project work lives — production-shaped pipelines, lakehouses, and analytics stacks you can actually read and run.
+Data engineer from Mumbai. This account is where my project work lives: production-shaped pipelines, lakehouses, and analytics stacks you can actually read and run.
 
 Currently building data products at a large consumer-tech platform; previously built warehouses and pipelines for Fortune-500 retail & CPG clients. Databricks and Google Cloud certified.
 
@@ -25,4 +25,4 @@ Currently building data products at a large consumer-tech platform; previously b
 
 I take on freelance and contract data-engineering projects.
 
-🌐 **[Portfolio & services](https://ajit4518.github.io)** · 📧 **datadreamer.ajit@gmail.com** — I reply within 24 hours
+🌐 **[Portfolio & services](https://ajit4518.github.io)** · 📧 **datadreamer.ajit@gmail.com** (I reply within 24 hours)
